@@ -22,14 +22,16 @@ article, aside, canvas, details, embed,
 figure, figcaption, footer, header, hgroup,
 menu, nav, output, ruby, section, summary,
 time, mark, audio, video {
-	margin: 0;
-	padding: 0;
-	border: 0;
-	font-size: 100%;
-	font: inherit;
-	vertical-align: baseline;
-	font-family:  Georgia, serif;
-	color: #787878;
+	 .subHeading {
+        display: block;
+        font-size: 1em;
+        margin-top: 0.83em;
+        margin-bottom: 0.83em;
+        margin-left: 0;
+        margin-right: 0;
+        font-weight: normal;
+        font-family: 'Source Sans Pro', sans-serif;
+    }
 }
 /* HTML5 display-role reset for older browsers */
 article, aside, details, figcaption, figure,
@@ -61,6 +63,10 @@ i{
 
 }
 
+img {
+width: 100%;
+height: 100%;
+object-fit: cover;
 
 /* Your styles go here */
 
@@ -71,35 +77,37 @@ h1, h2, h3, h4, h5, h6{
 
 h1{
 	font-size: 2em;
-	color:#37424A;
+	color: black;
 	text-align: center;
-	line-height: 2em;
+	line-height: 1em;
 	margin-bottom: 20px;
 	margin-top: 20px;
 }
 
+img{ max-width: 100% }
+
 a {
-    color: #b84ab4;
+    color: Black;
     text-decoration: none;
 }
 
 .first-graph:first-letter {
 	float: left;
-	color: #37424A;
+	color: Black;
 	font-size: 2.5em;
 	line-height: 1em;
 	padding-top: 4px;
 	padding-right: 10px;
 	padding-left: 3px;
-	font-family: Georgia, serif;
+	font-family: 'Source Sans Pro', Helvetica, Arial, sans-serif;
 }
 
 
  p{
-    font-family:  Garamond, serif;
+    font-family:  'Source Sans Pro', Helvetica, Arial, sans-serif;
     font-size: 16px;
     line-height: 1.5em;
-    color: #393939;
+    color: Black;
     padding-bottom: 1.5em;
 
 }
@@ -114,14 +122,14 @@ div.wrap{
 
 .wrap p{
 	font-family:'Source Sans Pro', Helvetica, Arial, sans-serif;
-	color: #000000;
+	color: black;
 	font-size: 14px;
 	line-height: 1.2em;
 }
 
 h1, h2{
 	font-family: 'Source Sans Pro', Helvetica, Arial, sans-serif;
-	color: #363636;
+	color: black;
 	font-size: 20px;
 	margin-bottom: 20px;
 }
@@ -232,67 +240,4 @@ h1, h2{
 
 }
 
-/*Chart colors*/
-
-
-.yellow1{color:#403B00;}
-.yellow2{color:#807600;}
-.yellow3{color:#FFEC00;}
-.yellow4{color:#FFF799;}
-.yellow5{color:#FFFBCC;}
-
-.orange1{color:#331F02;}
-.orange2{color:#673F05;}
-.orange3{color:#CE7D09;}
-.orange4{color:#D8973A;}
-.orange5{color:#EBCB9D;}
-
-.red1{color: #401819;}
-.red2{color: #803133;}
-.red3{color: #FF6165;}
-.red4{color: #FFA0A3;}
-.red5{color: #FFDFE0;}
-
-.green1{color: #0A2C27;}
-.green2{color: #15574D;}
-.green3{color: #01f7b6;}
-.green4{color: #7FCEC2;}
-.green5{color: #D4EFEB;}
-
-.blue1{color: #051427;}
-.blue2{color: #09284E;}
-.blue3{color: #12509B;}
-.blue4{color: #7196C3;}
-.blue5{color: #D0DCEB;}
-
-
-
-.yellow1-bg{background-color:#403B00;}
-.yellow2-bg{background-color:#807600;}
-.yellow3-bg{background-color:#FFEC00;}
-.yellow4-bg{background-color:#FFF799;}
-.yellow5-bg{background-color:#FFFBCC;}
-
-.orange1-bg{background-color:#331F02;}
-.orange2-bg{background-color:#673F05;}
-.orange3-bg{background-color:#CE7D09;}
-.orange4-bg{background-color:#D8973A;}
-.orange5-bg{background-color:#EBCB9D;}
-
-.red1-bg{background-color: #401819;}
-.red2-bg{background-color: #803133;}
-.red3-bg{background-color: #FF6165;}
-.red4-bg{background-color: #FFA0A3;}
-.red5-bg{background-color: #FFDFE0;}
-
-.green1-bg{background-color: #0A2C27;}
-.green2-bg{background-color: #15574D;}
-.green3-bg{background-color: #01f7b6;}
-.green4-bg{background-color: #7FCEC2;}
-.green5-bg{background-color: #D4EFEB;}
-
-.blue1-bg{background-color: #051427;}
-.blue2-bg{background-color: #09284E;}
-.blue3-bg{background-color: #12509B;}
-.blue4-bg{background-color: #7196C3;}
-.blue5-bg{background-color: #D0DCEB;}
+/
