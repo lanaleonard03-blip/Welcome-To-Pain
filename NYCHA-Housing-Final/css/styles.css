@@ -1,0 +1,242 @@
+/*
+ * styles.css
+ *
+ * @author: Chopping Block (choppinblock.com)
+ *
+ */
+/* http://meyerweb.com/eric/tools/css/reset/
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	 .subHeading {
+        display: block;
+        font-size: 1em;
+        margin-top: 0.83em;
+        margin-bottom: 0.83em;
+        margin-left: 0;
+        margin-right: 0;
+        font-weight: normal;
+        font-family: 'Source Sans Pro', Helvetica, Arial, sans-serif
+    }
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+i{
+	font-style: italic;
+    font-weight: 200;
+
+}
+
+img {
+max-width: 100%;
+}
+
+/* Your styles go here */
+
+h1, h2, h3, h4, h5, h6{
+	font-family:'Source Sans Pro', Helvetica, Arial, sans-serif;
+
+}
+
+h1{
+	font-size: 2em;
+	color: black;
+	text-align: center;
+	line-height: 1em;
+	margin-bottom: 20px;
+	margin-top: 20px;
+}
+
+img{ max-width: 100% }
+
+a {
+    color: Black;
+    text-decoration: none;
+}
+
+.first-graph:first-letter {
+	float: left;
+	color: Black;
+	font-size: 2.5em;
+	line-height: 1em;
+	padding-top: 4px;
+	padding-right: 10px;
+	padding-left: 3px;
+	font-family: 'Source Sans Pro', Helvetica, Arial, sans-serif;
+}
+
+
+ p{
+    font-family:  'Source Sans Pro', Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5em;
+    color: Black;
+    padding-bottom: 1.5em;
+
+}
+
+/* flexbox code! */
+div.wrap{
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 20px;
+}
+
+.wrap p{
+	font-family:'Source Sans Pro', Helvetica, Arial, sans-serif;
+	color: black;
+	font-size: 14px;
+	line-height: 1.2em;
+}
+
+h1, h2{
+	font-family: 'Source Sans Pro', Helvetica, Arial, sans-serif;
+	color: black;
+	font-size: 20px;
+	margin-bottom: 20px;
+}
+
+.item{
+	width: 700px;
+}
+
+
+.content{
+	width:100%;
+	margin:0 auto;
+	max-width:600px;
+	text-align: justify;
+}
+
+
+
+.button {
+	font-family:'Source Sans Pro', Helvetica, Arial, sans-serif;
+	color: #fff ;
+    background-color:  #7c7c7d;
+    font-weight: normal;
+	display: inline-block;
+    padding: 6px 12px;
+    margin-bottom: 0;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.42857143;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    -ms-touch-action: manipulation;
+    touch-action: manipulation;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    background-image: none;
+    border: 1px solid #7c7c7d;
+    border-radius: 4px;
+}
+
+.button:hover {
+  background: #888;
+  text-decoration: none;
+
+}
+
+
+.mobile{
+	display:none;
+}
+
+.desktop{
+	display:block;
+}
+
+.legend{
+	width:100%;
+}
+
+.legend-text{
+	 float:left;
+}
+
+.legend-box{
+    padding-right: 10px;
+    float: left;
+    width: 46%;
+}
+
+.footnote{
+	font-size: 0.8em;
+    color: #888;
+    line-height: 1.5em;
+    clear: both;
+}
+
+
+/* Media queries */
+
+@media (max-width:480px) {
+	.content{
+		width:90%;
+	}
+	.mobile{
+		display:block;
+	}
+	.desktop{
+		display:none;
+	}
+	p{
+		font-size:14px;
+		padding-bottom: 1em;
+	}
+	.button-container{
+		text-align: center;
+	}
+
+	h1 {
+	    font-size: 1.5em;
+	    line-height: 1em;
+	    margin-bottom: 15px;
+	    margin-top: 15px;
+	}
+
+}
+
+
